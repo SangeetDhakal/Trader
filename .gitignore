@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large market data (GitHub 100MB limit)
+*.pkl
+spy.csv
+spy_minute*.csv
+spy_daily.csv
+detailedSpy*.csv
+alldata2.csv
+stocksData/
+
+# Local results / scratch
+test_result/
+buy_signals/
+unused programs/

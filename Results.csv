@@ -1,0 +1,57 @@
+Condition,Buy,Buy,Buy,RSI,Sell, Total Return ,Win Percentage,Average Per Year Return, Average Return Per Trade 
+Condition 1: 10 MA vs 50 MA,10 day MA > 1.05 50 day MA,10 day Vol > 252 day Vol,10 above 50 cross over,, MACD<-0.1," 2,531,493.34 ",41.89,48.18, 0.074 
+Condition 2: 7 MA vs 50 MA,7 day MA > 1.05 * 50 day MA,7 day Vol > 252 day Vol,7 above 50 cross over,, MACD<-0.1," 2,752,919.55 ",42.67,44.03, 0.069 
+Condition 3: 7 MA vs 20 MA,7 day MA > 1.05 * 20 day MA,7 day Vol > 20 day Vol,7 above 20 cross over,, MACD<-0.1," 3,990,699.69 ",41.41,54.65, 0.079 
+Condition 4: 7 EMA vs 20 EMA,7 day EMA > 1.05 * 20 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,, MACD<-0.1," 2,337,651.63 ",40.05,68.93, 0.101 
+Condition 5: 7 EMA vs 50 EMA,7 day EMA > 1.05 * 50 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,, MACD<-0.1," 2,710,300.63 ",40.51,38.78, 0.048 
+Condition 7: 7 Median vs 20 Median,7 day Median > 1.05 * 20 day Median,7 day Vol > 20 day Vol,7 above 20 cross over,, MACD<-0.1," 3,964,184.84 ",41.89,43.57, 0.063 
+Condition 8: 7 Median vs 50 Median,7 day Median > 1.05 * 50 day Median,7 day Vol > 50 day Vol,7 above 20 cross over,, MACD<-0.1," 3,226,684.70 ",41.67,40.28, 0.056 
+Condition 9: 10 Median vs 50 Median,10 day Median > 1.05 * 50 day Median,10 day Vol > 50 day Vol,7 above 20 cross over,, MACD<-0.1," 2,815,248.51 ",41.42,42.71, 0.061 
+Condition 1: 10 MA vs 50 MA,10 day MA > 1.05 50 day MA,10 day Vol > 252 day Vol,10 above 50 cross over,<65, MACD<-0.1," 1,101,252.38 ", 39.44 , 71.57 , 0.123 
+Condition 2: 7 MA vs 50 MA,7 day MA > 1.05 * 50 day MA,7 day Vol > 252 day Vol,7 above 50 cross over,<65, MACD<-0.1," 1,196,148.01 ", 39.94 , 67.16 , 0.124 
+Condition 3: 7 MA vs 20 MA,7 day MA > 1.05 * 20 day MA,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.1," 2,150,920.10 ", 38.81 , 102.35 , 0.183 
+Condition 4: 7 EMA vs 20 EMA,7 day EMA > 1.05 * 20 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.1," 724,899.93 ", 38.15 , 147.20 , 0.269 
+Condition 5: 10 EMA vs 50 EMA,7 day EMA > 1.05 * 50 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.1," 1,534,159.06 ", 38.37 , 53.18 , 0.073 
+Condition 7: 7 Median vs 20 Median,7 day Median > 1.05 * 20 day Median,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.1," 2,223,654.18 ", 39.73 , 70.19 , 0.122 
+Condition 8: 7 Median vs 50 Median,7 day Median > 1.05 * 50 day Median,7 day Vol > 50 day Vol,7 above 20 cross over,<65, MACD<-0.1," 1,833,183.11 ", 39.66 , 47.39 , 0.080 
+Condition 9: 10 Median vs 50 MA,10 day Median > 1.05 * 50 day Median,10 day Vol > 50 day Vol,7 above 20 cross over,<65, MACD<-0.1," 1,521,523.76 ", 39.67 , 50.84 , 0.087 
+Condition 1: 10 MA vs 50 MA,10 day MA > 1.05 50 day MA,10 day Vol > 252 day Vol,10 above 50 cross over,<75, MACD<-0.1," 2,049,394.36 ", 40.46 , 50.33 , 0.081 
+Condition 2: 7 MA vs 50 MA,7 day MA > 1.05 * 50 day MA,7 day Vol > 252 day Vol,7 above 50 cross over,<75, MACD<-0.1," 2,214,324.11 ", 41.50 , 45.42 , 0.074 
+Condition 3: 7 MA vs 20 MA,7 day MA > 1.05 * 20 day MA,7 day Vol > 20 day Vol,7 above 20 cross over,<75, MACD<-0.1," 3,514,843.72 ", 40.64 , 60.38 , 0.091 
+Condition 4: 7 EMA vs 20 EMA,7 day EMA > 1.05 * 20 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,<75, MACD<-0.1," 1,826,683.14 ", 39.21 , 80.90 , 0.121 
+Condition 5: 10 EMA vs 50 EMA,7 day EMA > 1.05 * 50 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,<75, MACD<-0.1," 2,335,934.14 ", 39.74 , 40.91 , 0.052 
+Condition 7: 7 Median vs 20 Median,7 day Median > 1.05 * 20 day Median,7 day Vol > 20 day Vol,7 above 20 cross over,<75, MACD<-0.1," 3,565,536.42 ", 41.31 , 46.57 , 0.070 
+Condition 8: 7 Median vs 50 Median,7 day Median > 1.05 * 50 day Median,7 day Vol > 50 day Vol,7 above 20 cross over,<75, MACD<-0.1," 2,797,923.15 ", 40.91 , 41.02 , 0.060 
+Condition 9: 10 Median vs 50 MA,10 day Median > 1.05 * 50 day Median,10 day Vol > 50 day Vol,7 above 20 cross over,<75, MACD<-0.1," 2,345,700.85 ", 40.59 , 43.20 , 0.064 
+Condition 1: 10 MA vs 50 MA,10 day MA > 1.05 50 day MA,10 day Vol > 252 day Vol,10 above 50 cross over,<65, MACD<-0.2," 2,866,440.07 ", 37.39 , 56.06 , 0.217 
+Condition 2: 7 MA vs 50 MA,7 day MA > 1.05 * 50 day MA,7 day Vol > 252 day Vol,7 above 50 cross over,<65, MACD<-0.2," 3,527,275.43 ", 37.95 , 61.54 , 0.232 
+Condition 3: 7 MA vs 20 MA,7 day MA > 1.05 * 20 day MA,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.2," 5,173,312.99 ", 37.47 , 78.51 , 0.275 
+Condition 4: 7 EMA vs 20 EMA,7 day EMA > 1.05 * 20 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.2," 2,580,648.77 ", 35.06 , 133.29 , 0.446 
+Condition 5: 10 EMA vs 50 EMA,7 day EMA > 1.05 * 50 day EMA,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.2," 4,031,547.37 ", 38.02 , 54.36 , 0.161 
+Condition 7: 7 Median vs 20 Median,7 day Median > 1.05 * 20 day Median,7 day Vol > 20 day Vol,7 above 20 cross over,<65, MACD<-0.2," 5,451,512.00 ", 38.72 , 60.34 , 0.205 
+Condition 8: 7 Median vs 50 Median,7 day Median > 1.05 * 50 day Median,7 day Vol > 50 day Vol,7 above 20 cross over,<65, MACD<-0.2," 4,292,730.11 ", 39.15 , 46.20 , 0.159 
+Condition 9: 10 Median vs 50 MA,10 day Median > 1.05 * 50 day Median,10 day Vol > 50 day Vol,7 above 20 cross over,<65, MACD<-0.2," 3,645,417.16 ", 38.75 , 48.87 , 0.177 
+Condition 1: 10 MA vs 50 MA,,,,,," 2,975,832.22 ", 37.39 , 58.20 , 0.23 
+Condition 2: 7 MA vs 50 MA,,,,,," 3,659,388.55 ", 37.95 , 63.84 , 0.24 
+Condition 3: 7 MA vs 20 MA,,,,,," 5,395,046.24 ", 37.47 , 81.88 , 0.29 
+Condition 4: 7 EMA vs 20 EMA,,,,,," 2,677,936.03 ", 35.06 , 138.31 , 0.46 
+Condition 5: 10 EMA vs 50 EMA,,,,,," 4,180,470.08 ", 38.02 , 56.36 , 0.17 
+Condition 7: 7 Median vs 20 Median,,,,,," 5,703,176.71 ", 38.72 , 63.13 , 0.21 
+Condition 8: 7 Median vs 50 Median,,,,,," 4,474,986.84 ", 39.15 , 48.16 , 0.17 
+Condition 9: 10 Median vs 50 MA,,,,,," 3,796,877.03 ", 38.75 , 50.91 , 0.18 
+Condition 1: 10 MA vs 50 MA,,,,,," 1,917,606.33 ",27.47115889,61.72929991,0.125695223
+Condition 2: 7 MA vs 50 MA,,,,,," 2,624,433.79 ",27.16028655,74.16765908,0.14687899
+Condition 3: 7 MA vs 20 MA,,,,,," 4,029,999.45 ",25.28373825,97.00576314,0.178666406
+Condition 4: 7 EMA vs 20 EMA,,,,,," 1,753,119.11 ",23.30198537,167.1927563,0.261698629
+Condition 5: 10 EMA vs 50 EMA,,,,,," 3,243,606.34 ",28.77810229,65.29289934,0.110154396
+Condition 7: 7 Median vs 20 Median,,,,,," 4,540,168.44 ",27.11827691,74.30004612,0.140501592
+Condition 8: 7 Median vs 50 Median,,,,,," 3,484,245.65 ",29.35245625,52.97533217,0.106777164
+Condition 9: 10 Median vs 50 MA,,,,,," 2,772,438.07 ",29.06891793,55.02005727,0.112526913
+Condition 1: 10 MA vs 50 MA,,,,,," 4,001,777.20 ", 36.03 , 73.65 , 0.27 
+Condition 2: 7 MA vs 50 MA,,,,,," 4,157,282.28 ", 36.69 , 68.93 , 0.25 
+Condition 3: 7 MA vs 20 MA,,,,,," 12,391,018.90 ", 35.73 , 175.51 , 0.58 
+Condition 4: 7 EMA vs 20 EMA,,,,,," 3,264,816.06 ", 31.57 , 152.24 , 0.46 
+Condition 5: 10 EMA vs 50 EMA,,,,,," 4,659,652.50 ", 36.81 , 59.88 , 0.17 
+Condition 7: 7 Median vs 20 Median,,,,,," 6,766,451.28 ", 37.50 , 70.93 , 0.23 
+Condition 8: 7 Median vs 50 Median,,,,,," 8,561,531.23 ", 38.21 , 88.69 , 0.29 
+Condition 9: 10 Median vs 50 MA,,,,,," 20,369,282.69 ", 37.72 , 261.76 , 0.91 
